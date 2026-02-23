@@ -49,3 +49,13 @@ a {
   display: block;
   object-fit: cover;
 }
+
+/* ask ai */
+.ask-ai-wrapper {
+  max-width: 800px;
+}
+
+.ask-ai-wrapper button {
+  padding-left: 2.6rem;
+  padding-right: 2.6rem;
+}
