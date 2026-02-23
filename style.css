@@ -12,6 +12,10 @@ $cyan:    #0dcaf0;
 
 */
 
+.section {
+  padding: 5rem 0;
+}
+
 /* removes border around hamburger */
 .navbar-toggler:focus,
 .navbar-toggler:active,
@@ -58,4 +62,17 @@ a {
 .ask-ai-wrapper button {
   padding-left: 2.6rem;
   padding-right: 2.6rem;
+}
+
+/* items */
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 1.5rem;
+}
+
+.item a {
+  text-decoration: underline !important;
+  color: rgba(0, 0, 0, 0.65);
 }
