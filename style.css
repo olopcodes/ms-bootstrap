@@ -37,3 +37,15 @@ a {
 .navbar .btn-link:hover {
   color: #0d6efd;
 }
+
+/* hero styles */
+
+.hero .carousel-item {
+  height: 600px;
+  position: relative;
+}
+
+.hero img {
+  display: block;
+  object-fit: cover;
+}
