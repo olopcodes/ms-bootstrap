@@ -35,19 +35,18 @@
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
           <ul class="navbar-nav me-auto mb-2 mb-lg-0">
             <li class="nav-item">
-              <a class="nav-link" aria-current="page" href="#">Products</a>
+              <a class="nav-link" aria-current="page" href="#products"
+                >Products</a
+              >
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#">Deals</a>
+              <a class="nav-link" href="#featured">Featured</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" aria-current="page" href="#">Ask AI</a>
+              <a class="nav-link" aria-current="page" href="#ask">Ask AI</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#">Reviews</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">About Our AI</a>
+              <a class="nav-link" href="#reviews">Reviews</a>
             </li>
           </ul>
           <div class="navbar-right text-capitalize">
@@ -143,7 +142,7 @@
       </div>
     </section>
     <!-- ask ai -->
-    <section id="ask-ai" class="ask-ai section px-2">
+    <section id="ask" class="ask-ai section px-2">
       <div class="container-xl">
         <div class="row justify-content-center">
           <div
@@ -206,7 +205,7 @@
     <!-- 4 cards products-->
     <section class="products section bg-light" id="products">
       <div class="container-xl">
-        <div class="row">
+        <div class="products-cards row">
           <div class="col">
             <div class="card" style="width: 18rem">
               <img
@@ -263,15 +262,107 @@
             </div>
           </div>
         </div>
+        <div id="featured" class="featured row py-5 bg-white">
+          <div
+            class="col-12 col-md-6 p-5 d-flex flex-column justify-content-center"
+          >
+            <h3 class="display-6">Check out our featured product</h3>
+            <p class="lead">
+              Take a look at what we have to offer. More items like this
+            </p>
+            <button class="btn btn-primary">shop now</button>
+          </div>
+          <div class="col-12 col-md-6 p-4">
+            <img
+              class="rounded"
+              src="https://plus.unsplash.com/premium_photo-1681302547899-9339f12aca53?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGxhcHRvcHxlbnwwfHwwfHx8MA%3D%3D"
+              alt="laptop"
+            />
+          </div>
+        </div>
       </div>
     </section>
-    <!-- two col section features -->
-
-    <!-- 4 card section deals -->
-
-    <!-- 3 card section about ai -->
 
     <!-- slider reviews-->
+    <section id="reviews" class="reviews section">
+      <div class="container-xl">
+        <!-- code below is from -->
+        <!-- https://mdbootstrap.com/docs/standard/extended/testimonials/  -->
+        <div>
+          <div class="row d-flex justify-content-center">
+            <div class="col-md-10 col-xl-8 text-center">
+              <h3 class="mb-4">Testimonials</h3>
+              <p class="mb-4 pb-2 mb-md-5 pb-md-0">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fugit,
+                error amet numquam iure provident voluptate esse quasi,
+                veritatis totam voluptas nostrum quisquam eum porro a pariatur
+                veniam.
+              </p>
+            </div>
+          </div>
+
+          <div class="row text-center d-flex align-items-stretch">
+            <div class="col-md-4 mb-5 mb-md-0 d-flex align-items-stretch">
+              <div class="card testimonial-card">
+                <div class="card-up" style="background-color: #9d789b"></div>
+                <div class="avatar mx-auto bg-white">
+                  <img
+                    src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(1).webp"
+                    class="rounded-circle img-fluid"
+                  />
+                </div>
+                <div class="card-body">
+                  <h4 class="mb-4">Maria Smantha</h4>
+                  <hr />
+                  <p class="dark-grey-text mt-4">
+                    <i class="fas fa-quote-left pe-2"></i>Lorem ipsum dolor sit
+                    amet eos adipisci, consectetur adipisicing elit.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-5 mb-md-0 d-flex align-items-stretch">
+              <div class="card testimonial-card">
+                <div class="card-up" style="background-color: #7a81a8"></div>
+                <div class="avatar mx-auto bg-white">
+                  <img
+                    src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(2).webp"
+                    class="rounded-circle img-fluid"
+                  />
+                </div>
+                <div class="card-body">
+                  <h4 class="mb-4">Lisa Cudrow</h4>
+                  <hr />
+                  <p class="dark-grey-text mt-4">
+                    <i class="fas fa-quote-left pe-2"></i>Neque cupiditate
+                    assumenda in maiores repudi mollitia architecto.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-0 d-flex align-items-stretch">
+              <div class="card testimonial-card">
+                <div class="card-up" style="background-color: #6d5b98"></div>
+                <div class="avatar mx-auto bg-white">
+                  <img
+                    src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(9).webp"
+                    class="rounded-circle img-fluid"
+                  />
+                </div>
+                <div class="card-body">
+                  <h4 class="mb-4">John Smith</h4>
+                  <hr />
+                  <p class="dark-grey-text mt-4">
+                    <i class="fas fa-quote-left pe-2"></i>Delectus impedit saepe
+                    officiis ab aliquam repellat rem unde ducimus.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- footer -->
     <script
